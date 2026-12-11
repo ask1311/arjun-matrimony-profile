@@ -450,7 +450,7 @@ body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;op
   <div class="sh reveal"><span class="label">Details</span><h2>The particulars</h2></div>
   <div class="dgrid reveal">
     <div class="dc"><h4>Personal</h4>
-      <div class="sp"><span>Date of birth</span><b>13 Nov 1998 &middot; 27 yrs</b></div>
+      <div class="sp"><span>Date of birth</span><b>13 Nov 1998 &middot; <span id="age">28</span> yrs</b></div>
       <div class="sp"><span>Height</span><b>5 ft 11 in</b></div>
       <div class="sp"><span>Marital status</span><b>Unmarried</b></div>
       <div class="sp"><span>Subcaste</span><b>Smartha &middot; Sankethi</b></div>
@@ -779,6 +779,9 @@ $$('.lt').forEach(b=>b.onclick=()=>{
     window.open('https://wa.me/?text='+encodeURIComponent("Arjun's horoscope (PDF downloaded, attach it here): "+location.href.split('#')[0]),'_blank');
   };
 })();
+</script>
+<script>
+(function(){ var d=new Date(), a=d.getFullYear()-1998; if(d.getMonth()<10||(d.getMonth()===10&&d.getDate()<13)) a--; var el=document.getElementById('age'); if(el) el.textContent=a; })();
 </script>
 </body>
 </html>
